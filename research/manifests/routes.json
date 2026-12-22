@@ -1,0 +1,196 @@
+{
+  "generatedAt": "2026-12-22T06:15:00-08:00",
+  "referenceBaseUrl": "https://nooir.webflow.io",
+  "robotsTxtPolicy": "User-agent: * / Disallow: / (probing stopped immediately upon detection; no proprietary assets downloaded)",
+  "screenshotEvidenceNote": "Five reference screenshot filenames were named in the prompt, though image files were not present inside the workspace directory.",
+  "routes": [
+    {
+      "id": "home",
+      "referenceUrl": "https://nooir.webflow.io/",
+      "localRoute": "/",
+      "category": "main",
+      "templateFamily": "landing",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "components": ["MediaHero", "ProjectCard", "ServicesCatalog", "InteractiveContactSheet", "MetricsBand", "PricingSection", "JournalCard", "FAQAccordion", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "about",
+      "referenceUrl": "https://nooir.webflow.io/about",
+      "localRoute": "/about",
+      "category": "main",
+      "templateFamily": "studio-profile",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "components": ["MetricsBand", "FAQAccordion", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "projects-index",
+      "referenceUrl": "https://nooir.webflow.io/projects",
+      "localRoute": "/projects",
+      "category": "main",
+      "templateFamily": "archive-paginated",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "components": ["ProjectCard", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "projects-page-2",
+      "referenceUrl": "https://nooir.webflow.io/projects?9f173d2d_page=2",
+      "localRoute": "/projects?page=2",
+      "category": "pagination",
+      "templateFamily": "archive-paginated",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "notes": "Uses clean ?page=2 convention instead of opaque Webflow query parameter.",
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "project-detail-family",
+      "referenceUrl": "https://nooir.webflow.io/project/*",
+      "localRoute": "/project/[slug]",
+      "category": "cms-detail",
+      "templateFamily": "case-study",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed-sample",
+      "discoveredReferenceSlugs": [
+        "neuro-vision",
+        "signal-form",
+        "lumen-digital",
+        "after-dark",
+        "vanta-studio",
+        "aurel-form",
+        "mono-vision"
+      ],
+      "localSlugs": [
+        "solis-grid-system",
+        "nordic-atelier",
+        "forma-acoustics",
+        "kinetik-pavilion",
+        "cobalt-press",
+        "meridian-workspace",
+        "verge-archive"
+      ],
+      "components": ["ProjectGallery", "ProjectCard", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "blogs-index",
+      "referenceUrl": "https://nooir.webflow.io/blogs",
+      "localRoute": "/blogs",
+      "category": "main",
+      "templateFamily": "editorial-index",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "components": ["JournalCard", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "blogs-detail-family",
+      "referenceUrl": "https://nooir.webflow.io/blogs/*",
+      "localRoute": "/blogs/[slug]",
+      "category": "cms-detail",
+      "templateFamily": "article",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed-sample",
+      "localSlugs": [
+        "strategy-as-structural-grid-for-brand-identity",
+        "designing-digital-interfaces-that-hold-attention-calmly",
+        "clarity-before-craft-in-brand-concepting",
+        "how-light-and-crop-shape-brand-perception",
+        "building-distinctive-web-systems-without-bloat",
+        "typography-as-the-primary-interface-surface"
+      ],
+      "components": ["ReadingProgress", "JournalCard", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "contact",
+      "referenceUrl": "https://nooir.webflow.io/contact",
+      "localRoute": "/contact",
+      "category": "main",
+      "templateFamily": "inquiry-form",
+      "discoverySource": "live-http-probe",
+      "verificationStatus": "http-200-observed",
+      "referenceHttpStatus": 200,
+      "components": ["ContactForm", "ContactCTA"],
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "style-guide",
+      "referenceUrl": "https://nooir.webflow.io/style-guide",
+      "localRoute": "/style-guide",
+      "category": "utility",
+      "templateFamily": "documentation",
+      "discoverySource": "live-http-probe",
+      "referenceHttpStatus": 200,
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "licenses",
+      "referenceUrl": "https://nooir.webflow.io/licenses",
+      "localRoute": "/licenses",
+      "category": "utility",
+      "templateFamily": "documentation",
+      "discoverySource": "live-http-probe",
+      "referenceHttpStatus": 200,
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "changelog",
+      "referenceUrl": "https://nooir.webflow.io/changelog",
+      "localRoute": "/changelog",
+      "category": "utility",
+      "templateFamily": "documentation",
+      "discoverySource": "live-http-probe",
+      "referenceHttpStatus": 200,
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "instructions",
+      "referenceUrl": "https://nooir.webflow.io/instructions",
+      "localRoute": "/instructions",
+      "category": "utility",
+      "templateFamily": "documentation",
+      "discoverySource": "live-http-probe",
+      "referenceHttpStatus": 200,
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "privacy",
+      "referenceUrl": null,
+      "localRoute": "/privacy",
+      "category": "utility-legal",
+      "templateFamily": "legal-draft",
+      "discoverySource": "local-requirement",
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "terms",
+      "referenceUrl": null,
+      "localRoute": "/terms",
+      "category": "utility-legal",
+      "templateFamily": "legal-draft",
+      "discoverySource": "local-requirement",
+      "implementationStatus": "implemented"
+    },
+    {
+      "id": "not-found",
+      "referenceUrl": "https://nooir.webflow.io/404",
+      "localRoute": "not-found.tsx",
+      "category": "utility-system",
+      "templateFamily": "error",
+      "discoverySource": "live-http-probe",
+      "referenceHttpStatus": 200,
+      "implementationStatus": "implemented"
+    }
+  ]
+}
