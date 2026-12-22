@@ -1,0 +1,146 @@
+/* Korta Studio Design System Tokens
+ * Original identity: Warm pale stone, deep graphite, vivid cobalt accent.
+ * Mobile-first base styles. Zero hardcoded brand values in component modules.
+ */
+
+:root {
+  /* Light editorial surfaces */
+  --bg-page: #f4f2ec;
+  --bg-surface: #eae6dc;
+  --bg-surface-elevated: #fbfaf7;
+  --border-subtle: #d4cfc3;
+  --border-strong: #9e988a;
+
+  /* Dark architectural surfaces */
+  --bg-dark: #141618;
+  --bg-dark-elevated: #1e2124;
+  --bg-dark-surface: #25292d;
+  --border-dark: #32373d;
+
+  /* Foregrounds (light surface) */
+  --fg-primary: #16181a;
+  --fg-secondary: #484c50;
+  --fg-muted: #5d6268;
+
+  /* Foregrounds (dark surface) */
+  --fg-on-dark: #f2efe9;
+  --fg-on-dark-secondary: #c2c5c8;
+  --fg-on-dark-muted: #989ea5;
+
+  /* Single primary accent: Vivid Cobalt */
+  --accent: #1f4bff;
+  --accent-hover: #1638cc;
+  --accent-active: #102a9e;
+  --accent-on-dark: #5c7eff;
+  --accent-on-dark-hover: #7a96ff;
+  --accent-fg: #fbfaf7;
+
+  /* Semantic feedback */
+  --status-error: #a61c1c;
+  --status-error-bg: #f9eaea;
+  --status-error-on-dark: #ff8f8f;
+  --status-success: #166534;
+  --status-success-bg: #eaf5ee;
+  --status-success-on-dark: #6ee7a0;
+  --status-warning: #8a4f06;
+
+  /* Overlays and focus */
+  --overlay-hero: rgba(20, 22, 24, 0.56);
+  --overlay-card: rgba(20, 22, 24, 0.52);
+  --overlay-strong: rgba(20, 22, 24, 0.72);
+  --focus-ring: #1f4bff;
+  --focus-ring-dark: #8ca4ff;
+  --disabled-opacity: 0.48;
+
+  /* Typography families (bound via next/font in root layout) */
+  --font-display: var(--font-syne), "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-dm-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Responsive typography scale (display >= 2.5x body) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.125rem, 1.4vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 2vw, 1.625rem);
+  --text-2xl: clamp(1.625rem, 3vw, 2.375rem);
+  --text-3xl: clamp(2.25rem, 4.6vw, 3.75rem);
+  --text-4xl: clamp(2.625rem, 6.4vw, 5.5rem);
+  --text-display: clamp(2.75rem, 7.6vw, 6.75rem);
+  --text-wordmark: clamp(4.25rem, 19vw, 17rem);
+
+  /* Line heights */
+  --leading-tight: 0.96;
+  --leading-snug: 1.12;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.68;
+
+  /* Tracking */
+  --tracking-tight: -0.03em;
+  --tracking-snug: -0.015em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-widest: 0.14em;
+
+  /* Measures */
+  --measure-display: 18ch;
+  --measure-heading: 26ch;
+  --measure-prose: 64ch;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --section-py: clamp(4rem, 9vw, 8.5rem);
+  --header-height: 4.5rem;
+
+  /* Radii (crisp architectural system) */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 9999px;
+
+  /* Motion tokens */
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-editorial: 640ms;
+  --duration-slow: 900ms;
+  --ease-enter: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-exit: cubic-bezier(0.55, 0.06, 0.68, 0.19);
+  --ease-standard: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --stagger-step: 70ms;
+  --reveal-distance: 28px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-skip: 100;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 1ms;
+    --duration-base: 1ms;
+    --duration-editorial: 1ms;
+    --duration-slow: 1ms;
+    --stagger-step: 0ms;
+    --reveal-distance: 0px;
+  }
+}
