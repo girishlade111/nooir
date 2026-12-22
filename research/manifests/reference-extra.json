@@ -1,0 +1,40 @@
+{
+  "utilityPages": [
+    {
+      "path": "/style-guide",
+      "status": 200
+    },
+    {
+      "path": "/licenses",
+      "status": 200
+    },
+    {
+      "path": "/changelog",
+      "status": 200
+    },
+    {
+      "path": "/instructions",
+      "status": 200
+    },
+    {
+      "path": "/401",
+      "status": 200
+    },
+    {
+      "path": "/404",
+      "status": 200
+    }
+  ],
+  "jsdelivrScripts": [
+    "cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css",
+    "cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"
+  ],
+  "projectDetailHeadingCount": 4,
+  "projectDetailStructureTypes": [
+    "heading",
+    "heading",
+    "heading",
+    "heading"
+  ],
+  "robotsTxt": "User-agent: *\nDisallow: /"
+}
