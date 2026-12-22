@@ -1,0 +1,222 @@
+.hero {
+  position: relative;
+  min-height: calc(100svh - var(--header-height));
+  background-color: var(--bg-dark);
+  color: var(--fg-on-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.mediaLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.panelMedia {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity var(--duration-editorial) var(--ease-enter);
+}
+
+.panelMediaActive {
+  opacity: 1;
+}
+
+.mediaImg,
+.mediaVideo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 22, 24, 0.58) 0%,
+    rgba(20, 22, 24, 0.36) 44%,
+    rgba(20, 22, 24, 0.86) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--space-8);
+  padding-top: clamp(3.5rem, 10vw, 6rem);
+  padding-bottom: var(--space-8);
+}
+
+.topMeta {
+  margin-bottom: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.sceneCaption {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--fg-on-dark-secondary);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.headlineBlock {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 960px;
+}
+
+.headline {
+  font-size: var(--text-display);
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+  max-width: 14ch;
+}
+
+.subtext {
+  font-size: var(--text-lg);
+  color: var(--fg-on-dark-secondary);
+  max-width: 48ch;
+  line-height: var(--leading-relaxed);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.controlsBar {
+  position: relative;
+  z-index: 2;
+  border-top: 1px solid var(--border-dark);
+  background-color: rgba(20, 22, 24, 0.84);
+  backdrop-filter: blur(8px);
+}
+
+.controlsInner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+
+.tabList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.tabButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 52px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-dark);
+  background-color: transparent;
+  color: var(--fg-on-dark-secondary);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-enter),
+    background-color var(--duration-fast) var(--ease-enter),
+    color var(--duration-fast) var(--ease-enter);
+}
+
+.tabButton:hover {
+  border-color: var(--fg-on-dark-muted);
+  color: var(--fg-on-dark);
+}
+
+.tabButton[aria-selected="true"] {
+  border-color: var(--accent-on-dark);
+  background-color: rgba(92, 126, 255, 0.14);
+  color: var(--fg-on-dark);
+}
+
+.tabIndex {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: var(--tracking-widest);
+  color: var(--accent-on-dark);
+}
+
+.tabLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.playbackCluster {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.sceneDesc {
+  font-size: var(--text-xs);
+  color: var(--fg-on-dark-muted);
+  max-width: 42ch;
+}
+
+.playToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  min-width: 112px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-dark);
+  background-color: transparent;
+  color: var(--fg-on-dark);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.playToggle:hover {
+  border-color: var(--fg-on-dark);
+  background-color: var(--bg-dark-surface);
+}
+
+@media (min-width: 900px) {
+  .controlsInner {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: var(--space-8);
+  }
+
+  .playbackCluster {
+    justify-content: flex-end;
+  }
+}
