@@ -13,7 +13,8 @@ export function PricingSection({ packages }: PricingSectionProps) {
       {packages.map((pkg) => (
         <article
           key={pkg.id}
-          className={`${styles.card} ${pkg.featured ? styles.cardFeatured : ""}`}
+          className={`${styles.card} ${pkg.featured ? `${styles.cardFeatured} surface-dark` : ""}`}
+          data-theme={pkg.featured ? "dark" : undefined}
         >
           <div className={styles.top}>
             <div className={styles.tierRow}>

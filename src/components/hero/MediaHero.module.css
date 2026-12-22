@@ -163,13 +163,19 @@
 
 .tabLabel {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 0.625rem;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
   max-width: 100%;
+}
+
+@media (min-width: 640px) {
+  .tabLabel {
+    font-size: var(--text-xs);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
 }
 
 .playbackCluster {

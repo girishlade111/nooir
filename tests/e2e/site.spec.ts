@@ -85,7 +85,7 @@ test.describe("Korta Studio end-to-end verification", () => {
 
     // Test invalid submit shows error summary
     await page.getByRole("button", { name: "Send Message" }).click();
-    await expect(page.getByRole("alert")).toBeVisible();
+    await expect(page.locator("main").getByRole("alert")).toBeVisible();
 
     // Fill valid inquiry
     await page.getByLabel("First Name *").fill("Jordan");
