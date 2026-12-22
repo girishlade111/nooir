@@ -1,0 +1,215 @@
+import type { Service, PricingPackage } from "@/types/content";
+
+export const services: Service[] = [
+  {
+    id: "srv-brand",
+    slug: "brand-identity",
+    index: "01",
+    title: "Brand Identity",
+    summary: "Cohesive visual systems, wordmarks, typography, and print-to-digital guidelines.",
+    description:
+      "We build enduring visual identities grounded in clear positioning. Every mark, palette token, typographic ratio, and layout rule ships documented so internal teams can extend the brand confidently.",
+    media: {
+      id: "img-srv-brand",
+      src: "/assets/services/service-brand.webp",
+      alt: "Uncoated paper swatches in cream, charcoal, and cobalt alongside brass compass and plaster blocks",
+      width: 1200,
+      height: 900,
+    },
+    categories: ["Visual Identity", "Typography Systems", "Brand Guidelines"],
+    deliverables: [
+      "Positioning brief and creative territory",
+      "Original wordmark, symbol, and lockups",
+      "Color, surface, and contrast token system",
+      "Editorial print and digital usage manual",
+    ],
+    inquiryKey: "brand-identity",
+    sortOrder: 1,
+  },
+  {
+    id: "srv-web",
+    slug: "web-design",
+    index: "02",
+    title: "Web Design & Development",
+    summary: "Editorial multi-page websites, design systems, and fast production engineering.",
+    description:
+      "From architectural layout composition to TypeScript implementation, we deliver accessible, mobile-first websites structured around maintainable typed collections and clean performance budgets.",
+    media: {
+      id: "img-srv-web",
+      src: "/assets/services/service-web.webp",
+      alt: "Minimal studio aluminum display showing abstract light-and-dark grid layout on warm stone desk",
+      width: 1200,
+      height: 900,
+    },
+    categories: ["Editorial Web", "Design Systems", "Frontend Engineering"],
+    deliverables: [
+      "Responsive layout system (320px to 1920px)",
+      "Component library with 8 interactive states",
+      "Structured CMS-ready content architecture",
+      "SEO metadata, sitemap, and accessibility QA",
+    ],
+    inquiryKey: "web-design",
+    sortOrder: 2,
+  },
+  {
+    id: "srv-motion",
+    slug: "motion-design",
+    index: "03",
+    title: "Motion Design",
+    summary: "Purposeful choreography, kinetic typography, and reduced-motion-ready video loops.",
+    description:
+      "We treat motion as spatial feedback rather than ornament. Using GPU-friendly transforms, custom easing curves, and visibility-aware playback, motion enhances clarity without slowing down devices.",
+    media: {
+      id: "img-srv-motion",
+      src: "/assets/services/service-motion.webp",
+      alt: "Long-exposure abstract curved ribbons of electric cobalt and cool silver light on graphite",
+      width: 1200,
+      height: 900,
+    },
+    categories: ["Motion Tokens", "Scroll Choreography", "Media Loops"],
+    deliverables: [
+      "Motion timing and easing specification",
+      "Scroll-aware editorial transitions",
+      "Hero and campaign motion studies",
+      "Complete prefers-reduced-motion parity",
+    ],
+    inquiryKey: "motion-design",
+    sortOrder: 3,
+  },
+  {
+    id: "srv-direction",
+    slug: "creative-direction",
+    index: "04",
+    title: "Creative Direction",
+    summary: "Campaign concepts, photography briefs, material direction, and visual storytelling.",
+    description:
+      "Unified art direction aligning photography lighting, crop discipline, editorial pacing, and campaign tone across print monographs, product launches, and digital flagship spaces.",
+    media: {
+      id: "img-srv-direction",
+      src: "/assets/services/service-direction.webp",
+      alt: "Carved travertine sphere beside pleated linen drape and vertical cobalt glass rod",
+      width: 1200,
+      height: 900,
+    },
+    categories: ["Art Direction", "Campaign Concepts", "Editorial Curation"],
+    deliverables: [
+      "Visual language and lighting rules",
+      "Shot lists and aspect-ratio specifications",
+      "Material, set, and styling direction",
+      "Post-production crop and color review",
+    ],
+    inquiryKey: "creative-direction",
+    sortOrder: 4,
+  },
+  {
+    id: "srv-digital",
+    slug: "digital-experiences",
+    index: "05",
+    title: "Digital Experiences",
+    summary: "Interactive archives, product launches, and bespoke browser storytelling.",
+    description:
+      "When a launch or cultural exhibition deserves more than standard templates, we architect tactile, accessible interactive showcases that remain crisp, lightweight, and reliable.",
+    media: {
+      id: "img-srv-digital",
+      src: "/assets/services/service-digital.webp",
+      alt: "Minimal dark exhibition room with white and cobalt wireframe projection beams on charcoal walls",
+      width: 1200,
+      height: 900,
+    },
+    categories: ["Interactive Showcases", "Launch Sites", "Spatial Storytelling"],
+    deliverables: [
+      "Interactive concept prototyping",
+      "Pointer, touch, and keyboard parity",
+      "Optimized responsive media pipeline",
+      "Cross-browser verification suite",
+    ],
+    inquiryKey: "digital-experiences",
+    sortOrder: 5,
+  },
+];
+
+export const capabilities = [
+  { label: "Brand Strategy", detail: "Positioning, architecture, and verbal clarity" },
+  { label: "Visual Identity", detail: "Marks, typography, color tokens, and print craft" },
+  { label: "UI/UX Design", detail: "Information architecture and accessible flows" },
+  { label: "Web Development", detail: "Next.js, TypeScript, and modular CSS systems" },
+  { label: "Creative Direction", detail: "Photography briefs, pacing, and visual tone" },
+  { label: "Motion Design", detail: "GSAP choreography and native web animations" },
+  { label: "Design Systems", detail: "Semantic tokens and documented UI primitives" },
+  { label: "Interactive Launches", detail: "Editorial archives and media-led experiences" },
+];
+
+export const pricingPackages: PricingPackage[] = [
+  {
+    id: "pkg-foundation",
+    name: "Foundation",
+    audience: "Focused launches and early-stage studios",
+    description:
+      "Essential identity sharpening paired with a crisp, fast multi-section web presence built on scalable tokens.",
+    priceLabel: "$12,000",
+    currency: "USD",
+    billingUnit: "Example project estimate",
+    isExamplePricing: true,
+    included: [
+      "Core visual direction and token system",
+      "Responsive flagship landing and contact page",
+      "Accessible forms and SEO baseline",
+      "Four-week structured delivery cadence",
+    ],
+    limitations: [
+      "Single language and compact content scope",
+      "Custom motion shoot quoted separately",
+    ],
+    featured: false,
+    ctaLabel: "Inquire for Foundation",
+    servicePreselect: "brand-identity",
+  },
+  {
+    id: "pkg-expansion",
+    name: "Expansion",
+    audience: "Growing brands and creative companies",
+    description:
+      "Complete brand system, multi-page editorial website, structured project archive, journal, and purposeful motion language.",
+    priceLabel: "$28,000",
+    currency: "USD",
+    billingUnit: "Example project estimate",
+    isExamplePricing: true,
+    included: [
+      "Full identity system and documentation",
+      "Multi-page site with CMS-ready collections",
+      "Custom motion choreography with reduced-motion parity",
+      "Automated accessibility and responsive QA",
+      "Eight-week collaborative production cycle",
+    ],
+    limitations: [
+      "Third-party CMS or backend licensing billed directly",
+    ],
+    featured: true,
+    ctaLabel: "Inquire for Expansion",
+    servicePreselect: "web-design",
+  },
+  {
+    id: "pkg-full-studio",
+    name: "Full Studio",
+    audience: "Flagship rebrands and bespoke launches",
+    description:
+      "End-to-end brand transformation, campaign creative direction, interactive showcases, and engineering handoff.",
+    priceLabel: "Custom Scope",
+    currency: "USD",
+    billingUnit: "Contact for tailored proposal",
+    isExamplePricing: true,
+    included: [
+      "Multi-discipline creative direction and strategy",
+      "Bespoke interactive features and media pipeline",
+      "Complete design system and utility style guide",
+      "Cross-browser, Lighthouse, and security review",
+      "Dedicated post-launch handoff and guidance",
+    ],
+    limitations: [
+      "Scoped after technical and content discovery call",
+    ],
+    featured: false,
+    ctaLabel: "Discuss Custom Scope",
+    servicePreselect: "digital-experiences",
+  },
+];
