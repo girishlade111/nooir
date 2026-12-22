@@ -95,7 +95,18 @@
   gap: var(--space-8);
 }
 
+.faqSplit {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
 @media (min-width: 768px) {
+  .faqSplit {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--space-12);
+    align-items: start;
+  }
   .sectionHeaderRow {
     flex-direction: row;
     align-items: flex-end;

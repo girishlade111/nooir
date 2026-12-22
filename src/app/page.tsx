@@ -259,8 +259,8 @@ export default function HomePage() {
 
       {/* 11. FAQ */}
       <section className="section surface-alt hairline-top" aria-labelledby="faq-heading">
-        <div className="container split-grid">
-          <div style={{ gridColumn: "span 5" }}>
+        <div className={`container ${styles.faqSplit}`}>
+          <div>
             <span className="eyebrow">
               <span className="eyebrow-dot" aria-hidden="true" />
               FAQ
@@ -269,7 +269,7 @@ export default function HomePage() {
               Common questions before starting.
             </h2>
           </div>
-          <div style={{ gridColumn: "span 7" }}>
+          <div>
             <FAQAccordion items={homeFaqs} />
           </div>
         </div>
