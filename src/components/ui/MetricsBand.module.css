@@ -1,0 +1,63 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--border-subtle);
+  border-left: 1px solid var(--border-subtle);
+}
+
+.darkGrid {
+  border-color: var(--border-dark);
+}
+
+.cell {
+  padding: var(--space-5);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+}
+
+.darkGrid .cell {
+  border-color: var(--border-dark);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  color: var(--fg-secondary);
+}
+
+.darkGrid .label {
+  color: var(--fg-on-dark-secondary);
+}
+
+.note {
+  font-size: var(--text-xs);
+  color: var(--fg-muted);
+  line-height: 1.45;
+}
+
+.darkGrid .note {
+  color: var(--fg-on-dark-muted);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cell {
+    padding: var(--space-6);
+  }
+}

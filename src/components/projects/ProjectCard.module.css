@@ -1,0 +1,110 @@
+.card {
+  display: grid;
+  gap: var(--space-4);
+  group: card;
+}
+
+.mediaLink {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-dark-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.aspectWide {
+  aspect-ratio: 16 / 9;
+}
+
+.aspectFeature {
+  aspect-ratio: 16 / 10;
+}
+
+.aspectTall {
+  aspect-ratio: 4 / 3;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-editorial) var(--ease-enter);
+}
+
+.card:hover .image,
+.mediaLink:focus-visible .image {
+  transform: scale(1.035);
+}
+
+.conceptBadge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  background-color: rgba(20, 22, 24, 0.84);
+  color: var(--fg-on-dark);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--fg-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.titleLink {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  color: var(--fg-primary);
+  transition: color var(--duration-fast) var(--ease-enter);
+}
+
+.titleLink:hover {
+  color: var(--accent);
+}
+
+.title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.arrow {
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-enter);
+}
+
+.card:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+.summary {
+  color: var(--fg-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  max-width: 58ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image,
+  .arrow {
+    transition: none;
+  }
+
+  .card:hover .image {
+    transform: none;
+  }
+}
