@@ -1,0 +1,144 @@
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.sectionHeaderRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.muted {
+  color: var(--fg-secondary);
+}
+
+.mutedDark {
+  color: var(--fg-on-dark-secondary);
+}
+
+/* Asymmetrical featured work layout */
+.featuredGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+}
+
+/* Manifesto split */
+.manifestoGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+.manifestoMedia {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  background-color: var(--bg-dark-elevated);
+}
+
+.manifestoMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.manifestoBody {
+  display: grid;
+  gap: var(--space-5);
+  align-content: start;
+}
+
+/* Capabilities ledger */
+.capGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.capItem {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.capTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.capDetail {
+  font-size: var(--text-sm);
+  color: var(--fg-secondary);
+}
+
+/* Testimonials honest empty state */
+.emptyTestimonial {
+  padding: var(--space-8);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  display: grid;
+  gap: var(--space-4);
+  max-width: 780px;
+}
+
+/* Journal trio */
+.journalGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .sectionHeaderRow {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .capGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-10);
+  }
+
+  .journalGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+
+  .featuredGrid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--space-8);
+    row-gap: var(--space-12);
+  }
+
+  .leadItem {
+    grid-column: 1 / -1;
+  }
+
+  .leftPair {
+    grid-column: 1 / 7;
+  }
+
+  .rightPair {
+    grid-column: 7 / 13;
+  }
+
+  .concludeItem {
+    grid-column: 2 / 12;
+  }
+}
+
+@media (min-width: 960px) {
+  .manifestoGrid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-12);
+    align-items: center;
+  }
+}
